@@ -1,0 +1,207 @@
+
+    /* C:\xampp\htdocs\healthcare_blog\app\pages\login.css
+     */
+
+    *{  box-sizing: border-box;
+        margin: 0; padding: 0;
+        list-style: none; text-decoration: none;
+     }
+    body { 
+  font-family: "Poppins", sans-serif;
+}
+    .d-flexx{
+          display: flex; justify-content: center;
+      align-items: center;
+    }
+    .register{
+   
+      height: 100vh; width: 100%;
+  
+    }
+  
+    .register > *{
+      height:100vh; width:50%;   
+    }
+   
+ 
+    .reg_del_cont{
+      height:80%; width:60%;
+      min-width: 400px;
+    }
+
+       .reg_del_cont h1{
+        font-size: 30px;
+        font-weight: 700;
+        margin-bottom: 0px !important;
+       }
+    .reg_del_cont h4{
+        font-size: 12px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+        color: gray;
+       }
+    .reg_del_cont input:not([type="checkbox"]), .form-group + button{
+      width: 100%;
+      font-size: 12px;
+      padding: 5px;
+      border-radius: 8px;
+      border: solid 1px rgba(0, 0, 0, 0.517);
+    }
+       .reg_del_cont input::placeholder{
+        font-size: 13px;
+       }
+    .form-group{
+         margin-bottom: 25px;
+         font-size: 13px;
+         position: relative;
+         /* border: solid purple; */
+    }
+    .forget_pwd{
+        position: absolute; right: 0;
+        bottom: 30px;font-size: 12px;
+    }
+   .normal{
+    background-color: green;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    border: none;
+   }
+   /* Hover effect */
+.normal:hover {
+    background-color: #0c8f0c;   /* Slightly lighter green */
+    transform: translateY(-3px); /* Lift up effect */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Click (active) effect */
+.normal:active {
+    transform: translateY(1px) scale(0.97); /* Press down */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transition: 0.1s; /* Faster response when click */
+}
+   .online_reg{
+    margin-top: 30px;
+    border-top: solid 1px rgba(0, 0, 0, 0.517);
+   }
+   .online_reg h5{
+    text-align: center;
+    width: 50px;
+    font-size: 13px;
+    margin: 0 auto;
+    position: relative;bottom: 10px;
+    background-color: white;
+   }
+   .online_reg h4{
+    text-align: center;
+   }
+   .online_reg span{
+    color: black;
+    font-size: 12px;
+   }
+   .icon{
+    height: 20px;
+    width: 20px;
+   }
+   .reg_del_cont .pills{
+    margin-top: 25px;
+   }
+   .pills a{
+    gap: 5%;
+    border: solid 1px rgba(0, 0, 0, 0.517);
+    border-radius: 15px;
+    padding: 10px;
+    width: 45%;
+   }
+
+    .reg_img img{
+    
+            border-radius:50px 0 0 50px ;
+            height: 100%; 
+            width: 100%;
+             
+    }
+
+  
+
+   /* Mobile */
+@media (max-width: 600px) {
+  body{
+
+  }
+  .reg_details{
+   padding-top: 20px;
+    height: auto;   
+}
+   .reg_img{
+            border-radius:50px 0 0 50px ;
+            height: 100vh; width: 100%;
+            position: absolute; z-index: -2;
+           filter: brightness(.3);  
+    }
+      .reg_img img{
+        border-radius: 0;
+      }
+    .reg_del_cont{
+      min-width: 330px;
+
+    }
+    .register{
+        color: white;
+    }
+     .reg_del_cont input:not([type="checkbox"]){
+        background: transparent;
+        border: solid white;
+    }
+    .online_reg h5 {
+   color:black;
+    background-color: white;
+}
+    .pills a {
+    border: solid 1px white;
+}
+   .online_reg span {
+    color: white;
+}
+    .link{
+        color: bisque;
+    }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+      body{
+
+  }
+  .register{
+    justify-content: space-between;
+  }
+   .reg_img{
+       width: 35%;
+    overflow: hidden;         
+    }
+  
+    .reg_del_cont {
+    position: absolute; 
+    left: 5%;
+    width: 50%;
+    min-width: 350px;
+  
+}
+  .reg_details{
+    margin-top: 50px;
+    height: auto;   
+}
+}
+
+/* Laptop */
+@media (min-width: 901px) and (max-width: 1200px) {
+  
+}
+
+/* Large Desktop */
+@media (min-width: 1201px) {
+  
+}
+
